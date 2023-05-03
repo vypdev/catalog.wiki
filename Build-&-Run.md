@@ -54,3 +54,26 @@ final router = GoRouter(
 > Notice `CatalogComponent` class name is defined in `pubspec.yaml`
 
 ## Run without go_router
+
+Wrap your main app widget with:
+
+```dart
+runApp(
+  CatalogRunner(
+    args: args,
+    enabled: true,
+    application: MyApp(),
+    route: CatalogComponent.route,
+  ),
+);
+
+```
+
+> Notice `CatalogComponent` class name is defined in `pubspec.yaml`
+
+For running your catalog you can:
+
+- Use the `enabled` parameter as `true` to force the catalog.
+
+- Include `catalog` as flutter argument: `flutter run -d linux -a catalog`
+
