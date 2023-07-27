@@ -9,125 +9,30 @@ This package allows you to create a widget catalog. Every widget page of your ca
 
 > This package doesn't render your widgets in IDEA, Android Studio or Visual Studio Code.
 
-#### Installation
+### [Installation](https://github.com/landamessenger/catalog/wiki/Installation)
 
-```yaml
-dependencies:
-  catalog: ^0.0.1                           # android   ios   linux   macos   web   windows
+### [Previews](https://github.com/landamessenger/catalog/wiki/Previews)
 
-catalog:
-  base: "lib"                                       # app src
-  output: "ui/catalog"                              # catalog path -> /lib/ui/catalog/
-  pageFile: "catalog_component.dart"                # catalog page file
-  pageName: "CatalogComponent"                      # catalog page class
-  pageRoute: "catalog"                              # catalog route -> /catalog
-  runtimeConfigHolder: "assets/preview_config.json"
-  suffix: "preview"                                 # file suffix for preview files -> my_widget.preview.dart
-```
+[- What are previews?](https://github.com/landamessenger/catalog/wiki/Previews#what-are-previews)
 
-### Create a page for a widget
+[- Create a basic page for a widget](https://github.com/landamessenger/catalog/wiki/Previews#create-a-basic-page-for-a-widget)
 
-Include the `@Preview` annotation:
+[- Generate the preview and dummy files](https://github.com/landamessenger/catalog/wiki/Previews#generate-the-preview-and-dummy-files)
 
-```dart
-import 'package:catalog/catalog.dart';
-import 'package:flutter/material.dart';
+### [Dummies](https://github.com/landamessenger/catalog/wiki/Dummies)
 
-@Preview(
-  id: 'SizedContainerPreview',
-  path: 'sized/container',
-  description: 'Container with a max width of 700',
-  parameters: {
-    'child': 'dummy_text_small',
-  },
-)
-class SizedContainer extends StatelessWidget {
-  final Widget? child;
+[- What are dummies?](https://github.com/landamessenger/catalog/wiki/Dummies#what-are-dummies)
 
-  const SizedContainer({
-    Key? key,
-    this.child,
-  }) : super(key: key);
+[- Complex page catalog](https://github.com/landamessenger/catalog/wiki/Dummies#complex-page-catalog)
 
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      constraints: const BoxConstraints(
-        maxWidth: 700,
-      ),
-      child: child,
-    );
-  }
-}
-```
+[- Prepare dummies](https://github.com/landamessenger/catalog/wiki/Dummies#prepare-dummies)
 
-### Generate the preview and dummy files
+### [Build & Run](https://github.com/landamessenger/catalog/wiki/Build-&-Run)
 
-```bash
-flutter pub run catalog:preview && dart format lib/*
-```
+[- Building your catalog](https://github.com/landamessenger/catalog/wiki/Build-&-Run#building-your-catalog)
 
-```
-your_widget_folder
-    |
-    |-- preview
-    |   |
-    |   |-- dummy
-    |   |   |
-    |   |   |-- sized_container.dummy.dart      <-- dummy created (only created if not exist)
-    |   |
-    |   |-- sized_container.preview.dart        <-- preview created (always regenerated)
-    |
-    |--sized_container.dart                     <-- widget file
-```
+[- Run with go_router](https://github.com/landamessenger/catalog/wiki/Build-&-Run#run-with-go_router)
 
-> Notice the suffix `preview` is defined in `pubspec.yaml`
-
-### Generate your catalog
-
-```bash
-flutter pub run catalog:build && dart format lib/*
-```
-
-```
-   lib
-    |
-    |-- ui
-        |
-        |-- catalog
-            |
-            |-- catalog_component.dart                  <-- catalog created
-            |
-            |-- sized
-                |
-                |-- container
-                    |
-                    |-- sized_container.preview.dart    <-- widget page created
-
-```
-
-> Notice the suffix `preview` is defined in `pubspec.yaml`
-
-> Notice the catalog creation path is defined in `pubspec.yaml` (in this sample /lib/ui/catalog/)
-
-> Notice the catalog-page creation path is defined in `@Preview` and `pubspec.yaml` (in this sample /catalog/sized/container)
+[- Run without go_router](https://github.com/landamessenger/catalog/wiki/Build-&-Run#run-without-go_router)
 
 
-### Include the routes
-
-```dart
-final router = GoRouter(
-  routes: [
-    // ... other routes
-    
-    // add the catalog route in debug mode (can be run in release, but it is not recommended)
-    if (kDebugMode) CatalogComponent.route,
-  ],
-);
-```
-
-> Notice `CatalogComponent` class name is defined in `pubspec.yaml`
-
-## Run 🚀
-
-Run you app in debug mode. Then go to `/catalog`.
