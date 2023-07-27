@@ -65,7 +65,7 @@ This sample is really basic. The reality involves more complex scenarios. For wo
 Catalog works with `.preview.` and `.dummy.` files. These files are generated from your widget.
 
 ```bash
-flutter pub run catalog:preview && dart format lib/*
+dart run catalog:preview
 ```
 
 ```
