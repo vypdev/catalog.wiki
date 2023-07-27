@@ -1,5 +1,3 @@
-# Catalog
-
 This package allows you to create a widget catalog. Every widget page of your catalog can display one or more samples of your widget.
 
 *Where I see this catalog?* After you prepare your widgets, you must run your app and go to `/catalog`.
