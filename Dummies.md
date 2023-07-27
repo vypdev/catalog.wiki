@@ -16,8 +16,6 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:catalog/catalog.dart';
 import 'package:flutter/material.dart';
 import 'package:landa/data/model/profile.dart';
-import 'package:landa/utils/blurhash.dart';
-import 'package:landa/utils/loading_indicator.dart';
 
 @Preview(
   id: 'GsImagePreview',
@@ -38,14 +36,12 @@ class GsImage extends StatefulWidget {
   final double? width;
   final double? size;
   final double elevation;
-  final BorderRadiusGeometry? borderRadius;
 
   const GsImage({
     this.profile,
     this.size,
     this.height,
     this.width,
-    this.borderRadius,
     this.elevation = 0.0,
     Key? key,
   }) : super(key: key);
@@ -58,42 +54,7 @@ class GsImageState extends State<GsImage> {
 
   @override
   Widget build(BuildContext context) {
-    var url = widget.profile?.gsImageProfile;
-    if (url == null) {
-      return Container();
-    }
-    var borderRadius = widget.borderRadius ??
-        BorderRadius.all(
-          Radius.circular(widget.size == null ? 0 : widget.size! / 2),
-        );
-
-    var blurHash = widget.profile!.blurHash;
-
-    return SizedBox(
-      height: widget.size,
-      width: widget.size,
-      child: Material(
-        elevation: widget.elevation,
-        borderRadius: borderRadius,
-        clipBehavior: Clip.hardEdge,
-        child: CachedNetworkImage(
-          placeholder: (context, url) => blurHash != null
-              ? BlurHash(hash: blurHash)
-              : Stack(
-                  children: const [
-                    Align(
-                      alignment: Alignment.center,
-                      child: LoadingIndicator(),
-                    ),
-                  ],
-                ),
-          imageUrl: url,
-          width: widget.width ?? widget.size,
-          height: widget.height ?? widget.size,
-          fit: BoxFit.cover,
-        ),
-      ),
-    );
+     return Container(...); // any widget
   }
 }
 
