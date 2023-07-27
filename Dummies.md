@@ -3,7 +3,7 @@
 
 Dummies are dart classes that provide the dummy content of your sample (or samples). For working with dummies, `@Preview` annotations require an extra configuration.
 
-## Complex page catalog
+## Complex page catalog [(demo)](https://landamessenger.com/catalog/flights/information-bar)
 
 Creating previews for complex widgets is also easy. Let's check it with this widget.
 
