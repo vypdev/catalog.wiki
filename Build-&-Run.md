@@ -4,7 +4,7 @@ Once your previews are ready, build your `catalog` page.
 
 
 ```bash
-flutter pub run catalog:build && dart format lib/*
+dart run catalog:build
 ```
 
 ```
