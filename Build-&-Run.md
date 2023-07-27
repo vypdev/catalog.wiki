@@ -14,23 +14,27 @@ dart run catalog:build
         |
         |-- catalog
             |
-            |-- catalog_component.dart                  <-- catalog created
+            |-- catalog_component.dart                  <-- catalog created (main page)
             |
-            |-- sized
+            |-- componentsAPage
             |   |
-            |   |-- container
+            |   |-- componentsASubPageA
             |   |   |
-            |   |   |-- sized_container.dart    <-- widget page created
+            |   |   |-- component_a_a.dart              <-- widget page for created for component_a_a
             |   |
-            |   |-- sized_preview_page_dummy.dart
+            |   |-- componentsASubPageB
+            |   |   |
+            |   |   |-- component_a_b.dart              <-- widget page for created for component_a_b
+            |   |
+            |   |-- components_A_page_dummy.dart        <-- common page for componentsASubPageA and componentsASubPageB
             |
-            |-- images
+            |-- componentsBPage
                 |
-                |-- gsImage
+                |-- componentsBSubPageA
                 |   |
-                |   |-- gsImage.dart    <-- widget page created
+                |   |-- component_b_a.dart              <-- widget page created
                 |
-                |-- images_preview_page_dummy.dart
+                |-- components_B_page_dummy.dart        <-- common page for componentsBSubPageA
 
 ```
 
