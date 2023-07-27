@@ -101,7 +101,7 @@ class GsImageState extends State<GsImage> {
 
 Notice new `@Preview` parameters included:
 
-- `usesDummies`: Enables the use of dummy files in your widget. Dummy files are generated after running `flutter pub run catalog:preview`.
+- `usesDummies`: Enables the use of dummy files in your widget. Dummy files are generated after running `dart run catalog:preview`.
 
 - `dummyParameters`: Widget parameters that will be mocked from your dummy file.
 
