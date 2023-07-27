@@ -50,7 +50,11 @@ class SizedContainer extends StatelessWidget {
 
 - `description`: Description of your widget page.
 
-- `parameters`: In this sample, our widget only has a single parameter (`Widget? child`). You can include a basic dummy text widget as a parameter:
+- `parameters`: In this sample, our widget only has a single parameter (`Widget? child`). You can include two different mock components as parameter:
+
+`void_function_snackbar`: implements a snackback execution as parameter [(demo)](https://landamessenger.com/catalog/buttons/sign_in_with_phone).
+
+`dummy_text_small`: implements a basic dummy text widget as parameter [(demo)](https://landamessenger.com/catalog/sizer/center-container).
 
 ```
 parameters: {
