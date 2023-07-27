@@ -38,9 +38,9 @@ dart run catalog:build
 
 ```
 
-> Notice the catalog creation path is defined in `pubspec.yaml` (in this sample /lib/ui/catalog/)
+> Notice the catalog creation path is defined in `pubspec.yaml` (in this sample /lib/ui/catalog/).
 
-> Notice the catalog-page creation path is defined in `@Preview` and `pubspec.yaml` (in this sample /catalog/sized/container)
+> Notice the catalog main page creation path is defined in `@Preview` and `pubspec.yaml`.
 
 ## Run with go_router
 
