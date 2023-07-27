@@ -4,7 +4,7 @@
 
 Its purpose is to offer a quick view of your widget. You can mock any state your widget could need.
 
-## Create a basic page for a widget
+## Create a basic page for a widget [demo](https://landamessenger.com/catalog/buttons/sign_in_with_github)
 
 Creating pages for your catalog is easy. After including a few parameters, you'll have a complete page sample.
 
