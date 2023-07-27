@@ -123,7 +123,7 @@ your_widget_folder
 
 ## Prepare dummies
 
-> `flutter pub run catalog:preview && dart format lib/*`
+> `dart run catalog:preview`
 
 
 After running the `preview` command, a `dummy` file is generated if it does not exist.
