@@ -79,5 +79,5 @@ For running your catalog you can:
 
 - Use the `enabled` parameter as `true` to force the catalog.
 
-- Include `catalog` as flutter argument: `flutter run -d linux -a catalog`
+- Include `catalog` as flutter argument: `flutter run -d linux --dart-define catalog=true`
 
