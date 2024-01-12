@@ -64,8 +64,7 @@ Wrap your main app widget with:
 ```dart
 runApp(
   CatalogRunner(
-    args: args,
-    enabled: true,
+    enabled: true,   // <-- or use (--dart-define catalog=true) in command line
     application: MyApp(),
     route: CatalogComponent.route,
   ),
