@@ -312,15 +312,19 @@ Waiting for screenshots..
 
 ## Samples
 
-![1_en-US](https://github.com/landamessenger/catalog/assets/1783618/9ea92c56-9dbe-4b88-9bf9-d331d37a5840)
-![1_es-ES](https://github.com/landamessenger/catalog/assets/1783618/2cbc7e3e-1ee2-42f5-b46b-77d5fd109ed5)
+![1_en-US](https://github.com/landamessenger/catalog/assets/1783618/9f54eac2-b08c-42cb-983e-cc48951b252e)
+![1_es-ES](https://github.com/landamessenger/catalog/assets/1783618/a1e04c53-fdde-431f-b62f-2f4f6c286909)
 
-![1_APP_IPAD_PRO_3GEN_129_1](https://github.com/landamessenger/catalog/assets/1783618/81c6b9bc-e42c-4b44-842e-b2597088f871)
-![1_APP_IPAD_PRO_129_1](https://github.com/landamessenger/catalog/assets/1783618/3c5cfc0e-fb41-4f22-b428-270e89abc23e)
-![1_APP_IPHONE_55_1](https://github.com/landamessenger/catalog/assets/1783618/15ad93c1-e49b-4ceb-9665-85ec0296cd4e)
-![1_APP_IPHONE_65_1](https://github.com/landamessenger/catalog/assets/1783618/9c2f1683-ecf1-4818-bde9-16a15b293e28)
+![1_APP_IPAD_PRO_3GEN_129_1](https://github.com/landamessenger/catalog/assets/1783618/e6659662-3557-4c9b-b57f-f5f701b7ca5d)
+![1_APP_IPAD_PRO_129_1](https://github.com/landamessenger/catalog/assets/1783618/b7ce304d-5448-4121-80d9-602a2eaf1066)
+![1_APP_IPHONE_55_1](https://github.com/landamessenger/catalog/assets/1783618/1d0e0d07-1762-41f4-84cd-c3a65db04761)
+![1_APP_IPHONE_65_1](https://github.com/landamessenger/catalog/assets/1783618/04fd0805-b73c-4e84-ae62-a691c7f06b3d)
 
-![1_APP_IPAD_PRO_3GEN_129_1](https://github.com/landamessenger/catalog/assets/1783618/533eb599-6e01-405e-bc23-b3c70d9a1785)
-![1_APP_IPAD_PRO_129_1](https://github.com/landamessenger/catalog/assets/1783618/8a124885-9ca4-4eb1-8bac-ec0eeb1ae5e1)
-![1_APP_IPHONE_55_1](https://github.com/landamessenger/catalog/assets/1783618/24ea5883-c23f-4d90-92bc-57d2a9aa5016)
-![1_APP_IPHONE_65_1](https://github.com/landamessenger/catalog/assets/1783618/f130133b-4c3a-4bf7-870f-eef46f51ffe2)
+![1_APP_IPAD_PRO_3GEN_129_1](https://github.com/landamessenger/catalog/assets/1783618/3e8e10de-ab35-4d22-915a-7c439d783693)
+![1_APP_IPAD_PRO_129_1](https://github.com/landamessenger/catalog/assets/1783618/24e03aa0-cf93-4f56-a7c1-f2e9a2aff589)
+![1_APP_IPHONE_55_1](https://github.com/landamessenger/catalog/assets/1783618/cf853a5e-f873-4354-8bfd-14cd8b46c985)
+![1_APP_IPHONE_65_1](https://github.com/landamessenger/catalog/assets/1783618/abbbdff1-667c-4da5-a7d0-9b1dd05144a8)
+
+![1_APP_DESKTOP_1](https://github.com/landamessenger/catalog/assets/1783618/7e9e6bcd-2668-49a8-b780-5643f4da88f9)
+![1_APP_DESKTOP_1](https://github.com/landamessenger/catalog/assets/1783618/56131dda-b318-44e2-ba00-d47110707081)
+
