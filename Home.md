@@ -1,6 +1,6 @@
 
 
-This package allows you to create a widget catalog. Every widget page of your catalog can display one or more samples of your widget.
+This package allows you to create a widget catalog and all kinds of screenshots. Every widget page of your catalog can display one or more samples of your widget.
 
 *Where do I see this catalog?* After you prepare your widgets, you must run your app and go to `/catalog`.
 
@@ -9,7 +9,7 @@ This package allows you to create a widget catalog. Every widget page of your ca
 
 > This package doesn't render your widgets in IDEA, Android Studio, or Visual Studio Code.
 
-<p align="center"><img width="70%" vspace="10" src="https://github.com/landamessenger/catalog/assets/1783618/406f6689-a388-46d3-9010-01edd18dfedf"></p>
+<p align="center"><img width="30%" vspace="10" src="https://github.com/landamessenger/catalog/assets/1783618/406f6689-a388-46d3-9010-01edd18dfedf"></p>
 
 ### [Installation](https://github.com/landamessenger/catalog/wiki/Installation)
 
