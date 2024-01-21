@@ -9,7 +9,7 @@ This package allows you to create a widget catalog. Every widget page of your ca
 
 > This package doesn't render your widgets in IDEA, Android Studio, or Visual Studio Code.
 
-![catalog_sample](https://raw.githubusercontent.com/landamessenger/catalog/master/images/catalog_sample.png)
+<p align="center"><img width="70%" vspace="10" src="https://github.com/landamessenger/catalog/assets/1783618/406f6689-a388-46d3-9010-01edd18dfedf"></p>
 
 ### [Installation](https://github.com/landamessenger/catalog/wiki/Installation)
 
@@ -36,6 +36,16 @@ This package allows you to create a widget catalog. Every widget page of your ca
 [- Run with go_router](https://github.com/landamessenger/catalog/wiki/Build-&-Run#run-with-go_router)
 
 [- Run without go_router](https://github.com/landamessenger/catalog/wiki/Build-&-Run#run-without-go_router)
+
+### [Device Frames](https://github.com/landamessenger/catalog/wiki/Device-Frames)
+
+### [Screenshots](https://github.com/landamessenger/catalog/wiki/Screenshots)
+
+[- Fastlane screenshots](https://github.com/landamessenger/catalog/wiki/Screenshots#fastlane-screenshots)
+
+[- Multi-language support](https://github.com/landamessenger/catalog/wiki/Screenshots#multi-language-support)
+
+[- Samples](https://github.com/landamessenger/catalog/wiki/Screenshots#samples)
 
 ### [Catalog Sample](https://landamessenger.com/catalog)
 
