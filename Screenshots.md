@@ -309,3 +309,18 @@ Waiting for screenshots..
 📁 Creating output folder: ./android/fastlane/metadata/android/es-ES/images/phoneScreenshots/
 🖼️ Writing file: ./android/fastlane/metadata/android/es-ES/images/phoneScreenshots/1_es-ES.png
 ```
+
+## Samples
+
+![1_en-US](https://github.com/landamessenger/catalog/assets/1783618/9ea92c56-9dbe-4b88-9bf9-d331d37a5840)
+![1_es-ES](https://github.com/landamessenger/catalog/assets/1783618/2cbc7e3e-1ee2-42f5-b46b-77d5fd109ed5)
+
+![1_APP_IPAD_PRO_3GEN_129_1](https://github.com/landamessenger/catalog/assets/1783618/81c6b9bc-e42c-4b44-842e-b2597088f871)
+![1_APP_IPAD_PRO_129_1](https://github.com/landamessenger/catalog/assets/1783618/3c5cfc0e-fb41-4f22-b428-270e89abc23e)
+![1_APP_IPHONE_55_1](https://github.com/landamessenger/catalog/assets/1783618/15ad93c1-e49b-4ceb-9665-85ec0296cd4e)
+![1_APP_IPHONE_65_1](https://github.com/landamessenger/catalog/assets/1783618/9c2f1683-ecf1-4818-bde9-16a15b293e28)
+
+![1_APP_IPAD_PRO_3GEN_129_1](https://github.com/landamessenger/catalog/assets/1783618/533eb599-6e01-405e-bc23-b3c70d9a1785)
+![1_APP_IPAD_PRO_129_1](https://github.com/landamessenger/catalog/assets/1783618/8a124885-9ca4-4eb1-8bac-ec0eeb1ae5e1)
+![1_APP_IPHONE_55_1](https://github.com/landamessenger/catalog/assets/1783618/24ea5883-c23f-4d90-92bc-57d2a9aa5016)
+![1_APP_IPHONE_65_1](https://github.com/landamessenger/catalog/assets/1783618/f130133b-4c3a-4bf7-870f-eef46f51ffe2)
