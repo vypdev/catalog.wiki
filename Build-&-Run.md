@@ -1,46 +1,14 @@
 ## Building your catalog
 
-Once your previews are ready, build your `catalog` page.
-
+Once you have generated the previews of your widgets and their respective dummies you can create the component catalog. Once the catalog is created you will only have to choose how to display it (it will depend on whether you use `go_router` or not).
 
 ```bash
 dart run catalog:build
 ```
 
-```
-   lib
-    |
-    |-- ui
-        |
-        |-- catalog
-            |
-            |-- catalog_component.dart                  <-- catalog created (main page)
-            |
-            |-- componentsAPage
-            |   |
-            |   |-- componentsASubPageA
-            |   |   |
-            |   |   |-- component_a_a.dart              <-- widget page for created for component_a_a
-            |   |
-            |   |-- componentsASubPageB
-            |   |   |
-            |   |   |-- component_a_b.dart              <-- widget page for created for component_a_b
-            |   |
-            |   |-- components_A_page_dummy.dart        <-- common page for componentsASubPageA and componentsASubPageB
-            |
-            |-- componentsBPage
-                |
-                |-- componentsBSubPageA
-                |   |
-                |   |-- component_b_a.dart              <-- widget page created
-                |
-                |-- components_B_page_dummy.dart        <-- common page for componentsBSubPageA
+The catalog will be positioned in the location of your choice. This point can be configured from the `pubspec.yaml`.
 
-```
-
-> Notice the catalog creation path is defined in `pubspec.yaml` (in this sample /lib/ui/catalog/).
-
-> Notice the catalog main page creation path is defined in `@Preview` and `pubspec.yaml`.
+> You can check an example [here](https://github.com/landamessenger/catalog/tree/master/example/lib).
 
 ## Run with go_router
 
