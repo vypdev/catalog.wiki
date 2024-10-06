@@ -16,6 +16,14 @@
 
 [- Prepare dummies](https://github.com/landamessenger/catalog/wiki/Dummies#prepare-dummies)
 
+### [Test](https://github.com/landamessenger/catalog/wiki/Test)
+
+[- Tests](https://github.com/landamessenger/catalog/wiki/Test#tests)
+
+[- Integration Tests](https://github.com/landamessenger/catalog/wiki/Test#integration-tests)
+
+[- Sample](https://github.com/landamessenger/catalog/wiki/Test#sample)
+
 ### [Build & Run](https://github.com/landamessenger/catalog/wiki/Build-&-Run)
 
 [- Building your catalog](https://github.com/landamessenger/catalog/wiki/Build-&-Run#building-your-catalog)
