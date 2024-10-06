@@ -17,12 +17,8 @@ import 'package:catalog/catalog.dart';
 import 'package:flutter/material.dart';
 
 @Preview(
-  id: 'SizedContainerPreview',
-  path: 'sized/container',
   description: 'Container with a max width of 700',
-  parameters: {
-    'child': 'dummy_text_small',
-  },
+  parameters: ['child'],
 )
 class SizedContainer extends StatelessWidget {
   final Widget? child;
@@ -44,25 +40,9 @@ class SizedContainer extends StatelessWidget {
 }
 ```
 
-- `id`: Unique identifier of your catalog page.
-
-- `path`: Catalog route path. In this case `sized/container` builds `catalog/sized/container`.
-
 - `description`: Description of your widget page.
 
-- `parameters`: In this sample, our widget only has a single parameter (`Widget? child`). You can include two different mock components as parameter:
-
-`void_function_snackbar`: implements a snackback execution as parameter [(demo)](https://landamessenger.com/catalog/buttons/sign_in_with_phone).
-
-`dummy_text_small`: implements a basic dummy text widget as parameter [(demo)](https://landamessenger.com/catalog/sizer/center-container).
-
-```
-parameters: {
-  'child': 'dummy_text_small',
-},
-```
-
-This sample is really basic. The reality involves more complex scenarios. For working with complex parameters, keep reading how to build the `dummy` pages.
+- `parameters`: List of the parameters that form the constructor of our widget (at least the mandatory ones).
 
 ## Generate the preview and dummy files
 
@@ -75,15 +55,20 @@ dart run catalog:preview
 ```
 your_widget_folder
     |
-    |-- preview
+    |-- catalog
     |   |
     |   |-- dummy
     |   |   |
     |   |   |-- sized_container.dummy.dart      <-- dummy created (only created if not exist)
-    |   |
-    |   |-- sized_container.preview.dart        <-- preview created (always regenerated)
+    |   |   |-- other_container.dummy.dart      <-- dummy created (only created if not exist)
+    |   |   
+    |   |-- preview
+    |       |
+    |       |-- sized_container.preview.dart        <-- preview created (always regenerated) 
+    |       |-- other_container.preview.dart        <-- preview created (always regenerated) 
     |
     |--sized_container.dart                     <-- widget file
+    |--other_container.dart                     <-- widget file
 ```
 
 > Notice the suffix `preview` is defined in `pubspec.yaml`
