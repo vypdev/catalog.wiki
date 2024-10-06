@@ -3,69 +3,6 @@
 
 Dummies are dart classes that provide the dummy content of your sample (or samples). For working with dummies, `@Preview` annotations require an extra configuration.
 
-## Complex page catalog [(demo)](https://landamessenger.com/catalog/flights/information-bar)
-
-Creating previews for complex widgets is also easy. Let's check it with this widget.
-
-Include the `@Preview` annotation:
-
-> `gs_image.dart`
-
-```dart
-import 'package:cached_network_image/cached_network_image.dart';
-import 'package:catalog/catalog.dart';
-import 'package:flutter/material.dart';
-import 'package:landa/data/model/profile.dart';
-
-@Preview(
-  id: 'GsImagePreview',
-  path: 'images/gsImage',
-  description: 'Image builder for Cloud Storage files',
-  usesDummies: true,
-  dummyParameters: [
-    'profile',
-    'size',
-    'height',
-    'width',
-    'elevation',
-  ],
-)
-class GsImage extends StatefulWidget {
-  final Profile? profile;
-  final double? height;
-  final double? width;
-  final double? size;
-  final double elevation;
-
-  const GsImage({
-    this.profile,
-    this.size,
-    this.height,
-    this.width,
-    this.elevation = 0.0,
-    Key? key,
-  }) : super(key: key);
-
-  @override
-  GsImageState createState() => GsImageState();
-}
-
-class GsImageState extends State<GsImage> {
-
-  @override
-  Widget build(BuildContext context) {
-     return Container(...); // any widget
-  }
-}
-
-```
-
-Notice new `@Preview` parameters included:
-
-- `usesDummies`: Enables the use of dummy files in your widget. Dummy files are generated after running `dart run catalog:preview`.
-
-- `dummyParameters`: Widget parameters that will be mocked from your dummy file.
-
 ```
 your_widget_folder
     |
