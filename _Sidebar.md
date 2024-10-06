@@ -14,8 +14,6 @@
 
 [- What are dummies?](https://github.com/landamessenger/catalog/wiki/Dummies#what-are-dummies)
 
-[- Complex page catalog](https://github.com/landamessenger/catalog/wiki/Dummies#complex-page-catalog)
-
 [- Prepare dummies](https://github.com/landamessenger/catalog/wiki/Dummies#prepare-dummies)
 
 ### [Build & Run](https://github.com/landamessenger/catalog/wiki/Build-&-Run)
