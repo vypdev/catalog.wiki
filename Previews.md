@@ -17,22 +17,24 @@ import 'package:catalog/catalog.dart';
 import 'package:flutter/material.dart';
 
 @Preview(
-  description: 'Container with a max width of 700',
-  parameters: ['child'],
+  description: 'Container with a max width',
+  parameters: ['width', 'child'],
 )
 class SizedContainer extends StatelessWidget {
-  final Widget? child;
+  final double width;
+  final Widget child;
 
   const SizedContainer({
-    Key? key,
-    this.child,
-  }) : super(key: key);
+    super.key,
+    this.width = 500,
+    required this.child,
+  });
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      constraints: const BoxConstraints(
-        maxWidth: 700,
+      constraints: BoxConstraints(
+        maxWidth: width,
       ),
       child: child,
     );
