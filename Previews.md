@@ -31,14 +31,12 @@ class SizedContainer extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) {
-    return Container(
-      constraints: BoxConstraints(
-        maxWidth: width,
-      ),
-      child: child,
-    );
-  }
+  Widget build(BuildContext context) => Container(
+        constraints: BoxConstraints(
+          maxWidth: width,
+        ),
+        child: child,
+      );
 }
 ```
 
